@@ -4,65 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crealyn3D | Catálogo</title>
-    <meta name="description" content="Descubre la magia de Crealyn3D, tu destino para modelos 3D de alta calidad. Explora nuestro catálogo y encuentra la inspiración que necesitas para tus proyectos creativos.">
-    <link rel="stylesheet" href="css/styles.css">
-    
+    <meta name="description" content="Imprime tus ideas.">
+    <link rel="stylesheet" href="css/style.css"> <!-- Vincula el archivo CSS externo -->
 </head>
-<body>
-    <! -- Ecabezado -->
-    <header>
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#catalogo">Catálogo</a>
-            <a href="#contacto">Contacto</a>
 
-        </nav>
+<body>
+    <!-- Encabezado -->
+     <header class="header">
+        <div class="brand">
+            <h1>Crealyn3D</h1>
+            <p>Hacemos realidad tus ideas</p>
+        </div>
     </header>
 
-    <! -- Presentación -->
+    <!-- Contenido principal -->
+    <main class="container">
 
-    <main>
-        <section id="inicio">
-            <h2> Hacemos realidad tus ideas </h2>
-            <p> Descubre figuras coleccionables,
-                productos personalizados y artículos únicos
-            </p>
-            <a href="#catalogo">Explorar Catálogo</a>
-        </section>
+        <!-- Filtros -->
+         <nav class="filters" id="filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="coleccionables">Coleccionables</button>
+                <button class="filter-btn" data-filter="personalizados">Personalizados</button>
+                <button class="filter-btn" data-filter="hogar">Hogar</button>
+                <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+            </nav>
 
-        <! -- Catálogo -->  
-        <section id="catalogo">
-            <h2>Catálogo de Modelos 3D</h2>
-            <article>
-                <h3>Figuras coleccionables</h3>
-                <p>Figuras inspiradas en tus personajes favoritos</p> 
-            </article>
+            <!-- Productos -->
+             <section class="products-grid" id="products-container">
 
-            <article>
-                <h3>Productos personalizados</h3>
-                <p>Diseños únicos adaptados a tus necesidades</p>
-            </article>
+                <!-- JavaScript colocará aqui los productos -->
 
-            <article>
-                <h3>Accesorios</h3>
-                <p>Artículos únicos para tu hogar y escritorio</p>
-            </article>
-        </section>
+             </section>
 
-        <! -- Contacto -->
-        <section id="contacto">
-            <h2>¿Tienes alguna idea?</h2>
-            <p>Contáctanos y hagámosla realidad.</p>
-            <a href="https://www.instagram.com/crealyn3d/"> Visita nuestro instagram</a>
-        </section>
-
-        <!-- Pie de página -->
-        <footer>
-            <p>Crealyn3D - Hacemos realidad tus ideas</p>
-            <p>&copy; 2024 Crealyn3D. Todos los derechos reservados.</p>
-        </footer>
     </main>
 
+    <!-- WhatsApp flotante-->
+     <a href="https://wa.me/5577410826" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        WhatsApp
+    </a>
+
+
+    <!-- Archivos JavaScript-->
+     <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
 
 </body>
 </html>
