@@ -1,0 +1,226 @@
+/*===============================
+1. Variables de color
+=================================*/
+
+:root {
+    --azul: #0A4DBA;
+    --rojo: #F52A2A;
+    --blanco: #FFFFFF;
+    --gris: #F5F7FA;
+    --texto: #252525;
+}
+
+/*===============================
+2. Configuración general
+=================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/*===============================
+3. Encabezado
+=================================*/
+
+header{
+    background-color: var(--blanco);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+header h1{
+    color: var(--azul);
+    font-size: 28px;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color: var(--rojo);
+}
+
+/*===============================
+4. Contenido principal
+=================================*/
+
+main{
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section{
+    padding: 70px 20px;
+}
+
+/*===============================
+5. Presentación
+=================================*/
+
+#inicio {
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 100px 25px;
+    border-radius: 0 0 25px 25px;
+}
+
+#inicio h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#inicio p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   6. BOTONES
+================================= */
+
+#inicio a,
+#contacto a {
+    display: inline-block;
+    background-color: var(--rojo);
+    color: var(--blanco);
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#inicio a:hover,
+#contacto a:hover {
+    background-color: #D91F1F;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   7. CATÁLOGO
+================================= */
+
+#catalogo h2 {
+    color: var(--azul);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#catalogo article {
+    background-color: var(--gris);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border-left: 5px solid var(--azul);
+    transition: transform 0.3s;
+}
+
+#catalogo article:hover {
+    transform: translateY(-4px);
+}
+
+#catalogo article h3 {
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+
+/* =================================
+   8. CONTACTO
+================================= */
+
+#contacto {
+    text-align: center;
+    background-color: var(--gris);
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+
+#contacto h2 {
+    color: var(--azul);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#contacto p {
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   9. PIE DE PÁGINA
+================================= */
+
+footer {
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   10. ADAPTACIÓN A CELULARES
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    #inicio {
+        padding: 70px 15px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+}
