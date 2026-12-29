@@ -1,226 +1,285 @@
-/*===============================
-1. Variables de color
-=================================*/
-
-:root {
+/*=============================
+1. Variables
+==============================*/
+:root{
     --azul: #0A4DBA;
     --rojo: #F52A2A;
     --blanco: #FFFFFF;
-    --gris: #F5F7FA;
+    --fondo: #FAFAF9;
     --texto: #252525;
+    --gris: #777777;
+    --verde: #20C96B;
 }
 
-/*===============================
+/*=============================
 2. Configuración general
-=================================*/
-
-* {
+==============================*/
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html{
-    scroll-behavior: smooth;
-}
-
 body{
     font-family: Arial, sans-serif;
-    background-color: var(--blanco);
+    background: var(--fondo);
     color: var(--texto);
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
-/*===============================
-3. Encabezado
-=================================*/
-
-header{
-    background-color: var(--blanco);
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #eeeeee;
-}
-
-header h1{
-    color: var(--azul);
-    font-size: 28px;
-}
-
-nav{
-    display: flex;
-    gap: 25px;
-}
-
-nav a{
+a{
     text-decoration: none;
-    color: var(--texto);
-    font-weight: bold;
-    transition: color 0.3s;
 }
 
-nav a:hover{
-    color: var(--rojo);
+/*=============================
+3. Encabezado
+==============================*/
+
+.header{
+    text-align: center;
+    padding: 45px 20px 20px;
 }
 
-/*===============================
-4. Contenido principal
-=================================*/
+.brand h1{
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--azul);
+    letter-spacing: 2px;
+}
 
-main{
-    width: 84%;
-    max-width: 1200px;
+.brand p{
+    color: var(--gris);
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+/*=============================
+4. Contenedor
+==============================*/
+
+.container{
+    max-width: 1100px;
+    width: 92%;
     margin: auto;
 }
 
-section{
-    padding: 70px 20px;
+/*=============================
+5. Filtros
+==============================*/
+
+.filters{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 5px 0 20px;
 }
 
-/*===============================
-5. Presentación
-=================================*/
-
-#inicio {
-    background-color: var(--azul);
-    color: var(--blanco);
-    text-align: center;
-    padding: 100px 25px;
-    border-radius: 0 0 25px 25px;
+.filter-btn{
+    background: var(--blanco);
+    border: 1px solid #E5E5E5;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-#inicio h2 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-#inicio p {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-
-/* =================================
-   6. BOTONES
-================================= */
-
-#inicio a,
-#contacto a {
-    display: inline-block;
-    background-color: var(--rojo);
-    color: var(--blanco);
-    padding: 12px 25px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: transform 0.3s, background-color 0.3s;
-}
-
-#inicio a:hover,
-#contacto a:hover {
-    background-color: #D91F1F;
-    transform: translateY(-3px);
-}
-
-
-/* =================================
-   7. CATÁLOGO
-================================= */
-
-#catalogo h2 {
+.filter-btn:hover{
+    border-color: var(--azul);
     color: var(--azul);
-    font-size: 32px;
-    text-align: center;
-    margin-bottom: 35px;
 }
 
-#catalogo article {
-    background-color: var(--gris);
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 12px;
-    border-left: 5px solid var(--azul);
-    transition: transform 0.3s;
+.filter-btn.active{
+    background: var(--azul);
+    color: var(--blanco);
+    border-color: var(--azul);
 }
 
-#catalogo article:hover {
+/*=============================
+6. Grid de productos
+==============================*/
+
+.products-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    align-items: stretch;
+    padding-bottom: 50px;
+}
+
+/*=============================
+7. Tarjeta de producto
+==============================*/
+
+.product-card{
+    background: var(--blanco);
+    border: 1px solid #E5E5E5;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover{
     transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
 }
 
-#catalogo article h3 {
-    color: var(--azul);
-    margin-bottom: 8px;
+/*=============================
+8. Imagen del producto
+==============================*/
+
+.product-image{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
 }
 
+/*=============================
+9. Información del producto
+==============================*/
 
-/* =================================
-   8. CONTACTO
-================================= */
+.product-info{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
 
-#contacto {
-    text-align: center;
-    background-color: var(--gris);
+.product-infor h2{
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-info p{
+    color: var(--gris);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+/*=============================
+10. Etiquetas
+==============================*/
+
+.product-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.product-tags span{
+    background: #FFF1E9;
+    color: #D66B35;
+    padding: 3px 8px;
     border-radius: 20px;
-    margin-bottom: 50px;
+    font-size: 11px;
 }
 
-#contacto h2 {
-    color: var(--azul);
-    font-size: 32px;
-    margin-bottom: 15px;
+/*============================
+11. Precio
+==============================*/
+
+.product-info strong{
+    font-size: 18px;
+    margin-top: auto;
+    margin-bottom: 10px;
 }
 
-#contacto p {
-    margin-bottom: 25px;
-}
+/*============================
+12. Boton de producto
+==============================*/
 
-
-/* =================================
-   9. PIE DE PÁGINA
-================================= */
-
-footer {
-    background-color: var(--azul);
+.product-button{
+    display:block;
+    background: var(--verde);
     color: var(--blanco);
     text-align: center;
-    padding: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
+.product-button:hover{
+    background: #18A957;
+}
 
-/* =================================
-   10. ADAPTACIÓN A CELULARES
-================================= */
+/*==============================
+13. WhatsApp flotante
+==============================*/
 
-@media (max-width: 768px) {
+.whatsapp-float{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--verde);
+    color: var(--blanco);
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 100;
+}
 
-    header {
-        flex-direction: column;
-        gap: 15px;
-        padding: 20px;
+/*=============================
+14. Tablet
+==============================*/
+
+@media (max-width: 850px){
+    .products-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/*=============================
+15. Celular
+==============================*/
+
+@media (max-width: 550px) {
+
+    .header {
+        padding-top: 30px;
     }
 
-    nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
+    .brand h1 {
+        font-size: 36px;
     }
 
-    main {
+    .container {
         width: 94%;
     }
 
-    #inicio {
-        padding: 70px 15px;
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
     }
 
-    #inicio h2 {
-        font-size: 30px;
+    .product-info {
+        padding: 9px;
     }
 
-    section {
-        padding: 45px 15px;
+    .product-info h2 {
+        font-size: 14px;
+    }
+
+    .product-info p {
+        font-size: 12px;
+    }
+
+    .product-info strong {
+        font-size: 16px;
+    }
+
+    .product-button {
+        font-size: 11px;
     }
 
 }
