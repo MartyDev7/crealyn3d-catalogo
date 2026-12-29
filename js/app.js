@@ -15,7 +15,7 @@ function displayProducts(category = "todos"){
         card.innerHTML = `
             <img src="${product.image}" alt="${product.name}" class ="product-image">
             
-            div class="product-info">
+            <div class="product-info">
                 <h2>${product.name}</h2>
                 <p>${product.description}</p>
                 <div class="product-tags">
