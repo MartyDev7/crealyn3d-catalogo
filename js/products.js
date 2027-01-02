@@ -5,7 +5,12 @@ const products = [
         description: "Figuras inspiradas en tus personajes favoritos",
         category: "coleccionables",
         price: 250,
-        image: "assets/1.jpeg",
+        images:[
+            "assets/1.jpeg",
+            "assets/2.jpeg",
+            "assets/3.jpeg",
+            "assets/4.jpeg"
+        ], 
         tags:["Coleccionable", "Personalizable"]
     },
 
@@ -15,7 +20,9 @@ const products = [
         description: "Diseños únicos creados especialmente para ti.",
         category: "personalizados",
         price: 750,
-        image: "assets/2.jpeg",
+        images: [
+            "assets/2.jpeg"
+        ],
         tags:["Personalizable"]
     },
 
@@ -25,7 +32,9 @@ const products = [
         description: "Accesorios para el hogar que reflejan tu estilo.",
         category: "hogar",
         price: 150,
-        image: "assets/3.jpeg",
+        images: [
+            "assets/3.jpeg"
+        ],
         tags:["Decoración"]
     },
 
@@ -35,7 +44,9 @@ const products = [
         description: "Pequeños detalles para acompañarte",
         category: "accesorios",
         price: 100,
-        image: "assets/4.jpeg",
+        images: [
+            "assets/4.jpeg"
+        ],
         tags:["Personalizable"]
     }
 ];

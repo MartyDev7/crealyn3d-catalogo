@@ -13,7 +13,7 @@ function displayProducts(category = "todos"){
         card.classList.add("product-card");
 
         card.innerHTML = `
-            <img src="${product.image}" alt="${product.name}" class ="product-image">
+            <img src="${product.images[0]}" alt="${product.name}" class ="product-image">
             
             <div class="product-info">
                 <h2>${product.name}</h2>
